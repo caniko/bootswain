@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="bootswain">
+  <rect width="64" height="64" rx="14" fill="#332816"/>
+  <path d="M19 30h23l7 7v16H19Z" fill="#F8C56C"/>
+  <path d="M19 52V12h7v3l21 6-21 8v23Z" fill="#FFF0CF"/>
+  <path d="M30 43h12v5H30Z" fill="#332816"/>
+</svg>
