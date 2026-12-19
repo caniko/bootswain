@@ -19,7 +19,8 @@
 # features and randstructSeed. A prebuilt binary cannot honour patches, so
 # refuse them instead of silently dropping them. Not a formal: callPackage
 # would auto-fill it with pkgs.kernelPatches.
-assert lib.assertMsg ((args.kernelPatches or []) == []) "armbian-rockchip64-kernel is prebuilt and cannot apply boot.kernelPatches"; let
+assert lib.assertMsg ((args.kernelPatches or []) == []) "armbian-rockchip64-kernel is prebuilt and cannot apply boot.kernelPatches";
+let
   version = "6.18.44";
   modDirVersion = "${version}-current-rockchip64";
   debSuffix = "_26.8.3_arm64__${version}-S1efe-D5397-Pd9e5-C40fc-H2153-HK01ba-Vc222-B4990-R448a.deb";
